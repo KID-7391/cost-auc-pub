@@ -39,8 +39,8 @@ This is the official code for the paper "**Cost-aware AUC Optimization via Adapt
 
 1. We have provided some generated data splits (like `cifar-10-long-tail` and `cifar-100-long-tail` in `.npy` format) under the `data/` directory.
 2. For the **Tiny-ImageNet** dataset, you can download the original images and we recommend using the LMDB format for faster I/O.
-   * **Tiny-ImageNet Download**: [Link to Tiny-ImageNet](#)
-   * **LMDB Format Data**: [Link to LMDB Data](#)
+   * **Tiny-ImageNet Download**: [https://drive.google.com/file/d/1nbtLz3RnSGqspQv81Sp16pJfrbwNoiC-/view?usp=sharing](#)
+   * **LMDB Format Data**: [https://drive.google.com/file/d/1k9GWp1BLMfeZrxJm8xG1al6FEXxhnLoK/view?usp=sharing](#)
 3. Ensure the datasets are placed correctly according to the configuration files in `configs/datasets/`.
 
 ### Scripts
