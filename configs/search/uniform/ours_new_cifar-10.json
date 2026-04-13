@@ -1,0 +1,16 @@
+{
+	"models": ["resnet18"],
+    "datasets": ["cifar-10-long-tail-1"],
+    "methods": ["WAUC-FiniteDiff-Logistic"],
+    "costs": ["uniform-0-1", "uniform-0.4-0.9", "uniform-0.1-0.6"],
+    "training": {
+		"optimizer_params": {
+			"outter_lr": [1e-3, 1e-4],
+			"inner_lr": [1e-4]
+		},
+		"loss_params": {
+			"step": [1e-4, 1e-3],
+			"gamma": [1e-4, 1e-3, 1e-2, 1e-1]
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"type": "uniform",
+	"cost_name": "uniform-0-1",
+	"cost_params": {
+		"num_cost": 50,
+		"min": 0.01,
+		"max": 0.99
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"method_name": "InsRelaxedPAUC-TP",
+	"loss_type": "InsRelaxedPAUCLoss",
+	"loss_params": {"gamma": 0.005, "E_k": 0, "weight_scheme": "Poly", "AUC_type": "TP"},
+	"outter_update_iter": 1,
+	"optimizer_type": "MinMaxPAUCOptimizer",
+	"optimizer_params": {
+		"lr": 1e-3,
+		"weight_decay": 1e-5,
+		"momentum": 0.9,
+		"nesterov": false,
+		"reg_a": 1e-4,
+		"reg_b": 1e-4
+	},
+	"save_path": "./save/"
+}

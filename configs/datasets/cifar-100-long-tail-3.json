@@ -1,0 +1,11 @@
+{
+	"dataset_name": "cifar-100-long-tail-3",
+	"data_dir": "./data/cifar-100-long-tail",
+	"input_size": [32, 32],
+	"rpos": 1,
+	"rneg": 4,
+	"npy_style": true,
+	"class2id": {
+		"15": 1, "19": 1, "21": 1, "32": 1, "38": 1
+	}
+}

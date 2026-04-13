@@ -1,0 +1,60 @@
+{
+	"model": {
+		"model_type": "resnet18",
+		"num_classes": 1,
+		"//pretrained": "../pretrained_models/resnet18-5c106cde.pth",
+		"pretrained": null
+	},
+	"dataset": {
+		"dataset_name": "debug",
+		"data_dir": "./data/debug_data_npy",
+		"input_size": [32, 32],
+		"norm_params": {
+			"mean": [123.675, 116.280, 103.530],
+			"std": [58.395, 57.120, 57.375]
+		},
+		"use_lmdb": true,
+		"resampler_type": "None",
+		"sampler": {
+			"rpos": 1,
+			"rneg": 10
+		},
+		"npy_style": true,
+		"aug": true, 
+		"class2id": {
+			"0": 0, "1": 0, "2": 0, "3": 1, "4": 0,
+			"5":0, "6": 0, "7": 0, "8": 0, "9": 0
+		}
+	},
+	"cost": {
+		"type": "normal",
+		"cost_params": {
+			"num_cost": 100,
+			"min": 0.001,
+			"max": 0.999
+		}
+	},
+	"training": {
+		"method_name": "WAUC-Gau",
+		"additional_hyperparams_name": "",
+		"train_batch_size": 256,
+		"test_batch_size": 256,
+		"//train_batch_size": 1024,
+		"//test_batch_size": 8192,
+		"num_workers": 16,
+		"loss_type": "WAUCGauLoss",
+		"loss_params": {},
+		"outter_update_iter": 5,
+		"optimizer_type": "BiLevelOptimizer",
+		"optimizer_params": {
+			"outter_lr": 5e-3,
+			"inner_lr": 1e-3,
+			"weight_decay": 1e-5,
+			"momentum": 0,
+			"nesterov": false
+		},
+		"num_epoch": 50,
+		"save_path": "./save/",
+		"seed": 7
+	}
+}

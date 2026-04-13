@@ -1,0 +1,6 @@
+{
+	"dataset_name": "jane-street",
+	"data_dir": "./data/janestreet",
+	"rpos": 0,
+	"rneg": 0
+}

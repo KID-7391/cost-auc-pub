@@ -1,0 +1,10 @@
+{
+	"type": "exponential",
+	"cost_name": "exponential-2.0",
+	"cost_params": {
+		"num_cost": 50,
+		"lambd": 2.0,
+		"min": 0.01,
+		"max": 0.99
+	}
+}

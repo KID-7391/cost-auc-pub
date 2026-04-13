@@ -1,0 +1,11 @@
+{
+	"type": "normal",
+	"cost_name": "normal-0.5",
+	"cost_params": {
+		"num_cost": 50,
+		"mean": 0.5,
+		"std": 0.1,
+		"min": 0.01,
+		"max": 0.99
+	}
+}

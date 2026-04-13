@@ -1,0 +1,21 @@
+{
+	"method_name": "WAUC-FiniteDiff-Logistic",
+	"loss_type": "WAUCFiniteDiffLogisticLoss",
+	"loss_params": {
+		"num_sur_fn": 8,
+		"num_pert": 1000,
+		"step": 1e-4,
+		"gamma": 1e-2
+	},
+	"outter_update_iter": 1,
+	"optimizer_type": "FiniteDiffOptimizer",
+	"optimizer_params": {
+		"outter_lr": 1e-4,
+		"inner_lr": 1e-5,
+		"weight_decay": 1e-5,
+		"momentum": 0.9,
+		"nesterov": false
+	},
+	"num_epoch": 30,
+	"save_path": "./save_2509_wo_sq/"
+}

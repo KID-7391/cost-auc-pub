@@ -1,0 +1,15 @@
+{
+	"method_name": "WAUC-Log",
+	"loss_type": "WAUCLogLoss",
+	"loss_params": {"beta": 0.3, "const": 0},
+	"outter_update_iter": 1,
+	"optimizer_type": "SGDOptimizer",
+	"optimizer_params": {
+		"lr": 1e-3,
+		"weight_decay": 1e-5,
+		"momentum": 0.9,
+		"nesterov": false
+	},
+	"num_epoch": 100,
+	"save_path": "./save/"
+}

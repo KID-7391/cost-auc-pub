@@ -1,0 +1,16 @@
+{
+	"models": ["DAE"],
+    "datasets": ["jane-street"],
+	"methods": ["WAUC-FiniteDiff-Logistic"],
+    "costs": ["jane-street"],
+    "training": {
+		"optimizer_params": {
+			"outter_lr": [1e-3, 1e-2, 2e-2],
+			"inner_lr": [1e-4],
+			"alpha": [1e-6, 1e-5]
+		},
+		"loss_params": {
+			"step": [1e-5, 3e-5]
+		}
+	}
+}

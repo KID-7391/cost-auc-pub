@@ -1,0 +1,14 @@
+{
+	"method_name": "CS-Sq",
+	"loss_type": "CSSquareLoss",
+	"loss_params": {"gamma": 1},
+	"outter_update_iter": 1,
+	"optimizer_type": "SGDOptimizer",
+	"optimizer_params": {
+		"lr": 1e-3,
+		"weight_decay": 1e-5,
+		"momentum": 0.9,
+		"nesterov": false
+	},
+	"save_path": "./save/"
+}
